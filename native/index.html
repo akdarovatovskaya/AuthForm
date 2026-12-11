@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Учебный проект — Авторизация</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+    <header class="header">
+        <a class="logo" href="index.html">
+            <span aria-hidden="true">🎀</span>
+            Учебный проект
+        </a>
+    </header>
+
+    <div class="decorations" aria-hidden="true">
+        <span class="heart heart-1">♡</span>
+        <span class="heart heart-2">♡</span>
+        <span class="sparkle sparkle-1">✦</span>
+        <span class="sparkle sparkle-2">✧</span>
+        <span class="sparkle sparkle-3">✦</span>
+    </div>
+
+    <main class="main">
+
+        <section class="auth-card" aria-labelledby="auth-title">
+
+            <div class="bow" aria-hidden="true">🎀</div>
+
+            <h1 id="auth-title">Авторизация</h1>
+            <p class="subtitle">Войдите в свой аккаунт</p>
+
+            <div class="social-buttons">
+                <button type="button" class="social-button" data-provider="google">
+                    Войти через Google
+                </button>
+
+                <button type="button" class="social-button" data-provider="github">
+                    Войти через GitHub
+                </button>
+            </div>
+
+            <div class="separator">
+                <span>или</span>
+            </div>
+
+            <form id="login-form" novalidate>
+
+                <div class="form-group">
+                    <label for="email">Электронная почта</label>
+
+                    <input
+                        type="email"
+                        id="email"
+                        name="email"
+                        placeholder="Введите email"
+                        autocomplete="username"
+                        aria-describedby="email-error"
+                        required
+                    >
+
+                    <span class="error-message" id="email-error" aria-live="polite"></span>
+                </div>
+
+                <div class="form-group">
+                    <label for="password">Пароль</label>
+
+                    <div class="password-wrapper">
+                        <input
+                            type="password"
+                            id="password"
+                            name="password"
+                            placeholder="Введите пароль"
+                            autocomplete="current-password"
+                            minlength="8"
+                            aria-describedby="password-error"
+                            required
+                        >
+
+                        <button
+                            type="button"
+                            id="toggle-password"
+                            class="toggle-password"
+                            aria-label="Показать пароль"
+                            aria-controls="password"
+                        >
+                            <span aria-hidden="true">👁</span>
+                        </button>
+                    </div>
+
+                    <span class="error-message" id="password-error" aria-live="polite"></span>
+                </div>
+
+                <div class="form-options">
+                    <label class="remember-label">
+                        <input
+                            type="checkbox"
+                            id="remember"
+                            name="remember"
+                        >
+                        Запомнить меня
+                    </label>
+
+                    <button type="button" id="forgot-password" class="text-button">
+                        Забыли пароль?
+                    </button>
+                </div>
+
+                <button type="submit" class="login-button" id="login-button">
+                    Войти
+                    <span aria-hidden="true">→</span>
+                </button>
+
+                <p id="form-message" role="status" aria-live="polite"></p>
+
+            </form>
+
+            <p class="register-text">
+                Нет аккаунта?
+                <button type="button" id="register-button" class="text-button">
+                    Зарегистрироваться
+                </button>
+            </p>
+
+        </section>
+
+    </main>
+
+    <!-- Подвал сайта -->
+    <footer class="footer">
+        <p>© 2026 Учебный проект</p>
+        <p>Сквозной проект по веб-разработке</p>
+    </footer>
+
+</body>
+</html>
