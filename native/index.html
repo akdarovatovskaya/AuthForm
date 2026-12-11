@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="ru">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -7,28 +8,47 @@
     <link rel="stylesheet" href="style.css">
     <script src="script.js" defer></script>
 </head>
+
 <body>
 
     <header class="header">
         <a class="logo" href="index.html">
-            <span aria-hidden="true">🎀</span>
+            <img class="logo-bow" src="assets/bow-small.png" alt="">
             Учебный проект
         </a>
     </header>
 
     <div class="decorations" aria-hidden="true">
-        <span class="heart heart-1">♡</span>
-        <span class="heart heart-2">♡</span>
+
+        <img src="assets/heart-glass.png" class="floating heart-1" alt="">
+
+        <img src="assets/heart-glass-2.png" class="floating heart-2" alt="">
+
+        <img src="assets/heart-small.png" class="floating heart-3" alt="">
+
+        <img src="assets/heart-small.png" class="floating heart-4" alt="">
+
+        <img src="assets/bow-small.png" class="floating bow-1" alt="">
+
+        <img src="assets/bow-small.png" class="floating bow-2" alt="">
+
+        <img src="assets/bow-small.png" class="floating bow-3" alt="">
+
         <span class="sparkle sparkle-1">✦</span>
         <span class="sparkle sparkle-2">✧</span>
         <span class="sparkle sparkle-3">✦</span>
+        <span class="sparkle sparkle-4">✧</span>
+        <span class="sparkle sparkle-5">✦</span>
+
     </div>
 
     <main class="main">
 
         <section class="auth-card" aria-labelledby="auth-title">
 
-            <div class="bow" aria-hidden="true">🎀</div>
+            <div class="bow" aria-hidden="true">
+                <img src="assets/bow-diamond-2.png" alt="">
+            </div>
 
             <h1 id="auth-title">Авторизация</h1>
             <p class="subtitle">Войдите в свой аккаунт</p>
@@ -52,15 +72,8 @@
                 <div class="form-group">
                     <label for="email">Электронная почта</label>
 
-                    <input
-                        type="email"
-                        id="email"
-                        name="email"
-                        placeholder="Введите email"
-                        autocomplete="username"
-                        aria-describedby="email-error"
-                        required
-                    >
+                    <input type="email" id="email" name="email" placeholder="Введите email" autocomplete="username"
+                        aria-describedby="email-error" required>
 
                     <span class="error-message" id="email-error" aria-live="polite"></span>
                 </div>
@@ -69,25 +82,30 @@
                     <label for="password">Пароль</label>
 
                     <div class="password-wrapper">
-                        <input
-                            type="password"
-                            id="password"
-                            name="password"
-                            placeholder="Введите пароль"
-                            autocomplete="current-password"
-                            minlength="8"
-                            aria-describedby="password-error"
-                            required
-                        >
+                        <input type="password" id="password" name="password" placeholder="Введите пароль"
+                            autocomplete="current-password" minlength="8" aria-describedby="password-error" required>
 
-                        <button
-                            type="button"
-                            id="toggle-password"
-                            class="toggle-password"
-                            aria-label="Показать пароль"
-                            aria-controls="password"
-                        >
-                            <span aria-hidden="true">👁</span>
+                        <button type="button" id="toggle-password" class="toggle-password" aria-label="Показать пароль"
+                            aria-controls="password">
+                            <svg class="eye-open" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+
+                                <path d="M2 12s3.6-7 10-7 10 7 10 7
+                                        -3.6 7-10 7S2 12 2 12Z" />
+
+                                <circle cx="12" cy="12" r="3" />
+                            </svg>
+
+                            <svg class="eye-closed" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+
+                                <path d="M3 3l18 18
+                                        M10.6 5.1A11 11 0 0 1 12 5
+                                        c6.4 0 10 7 10 7a17 17 0 0 1-3 3.8
+                                        M6.2 6.2C3.5 8.3 2 12 2 12
+                                        s3.6 7 10 7a10 10 0 0 0 5-1.3
+                                        M9.9 9.9a3 3 0 0 0 4.2 4.2" />
+                            </svg>
                         </button>
                     </div>
 
@@ -96,11 +114,7 @@
 
                 <div class="form-options">
                     <label class="remember-label">
-                        <input
-                            type="checkbox"
-                            id="remember"
-                            name="remember"
-                        >
+                        <input type="checkbox" id="remember" name="remember">
                         Запомнить меня
                     </label>
 
@@ -136,4 +150,5 @@
     </footer>
 
 </body>
+
 </html>

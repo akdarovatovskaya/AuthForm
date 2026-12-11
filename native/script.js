@@ -123,8 +123,10 @@ togglePassword.addEventListener("click", () => {
         isHidden ? "Скрыть пароль" : "Показать пароль"
     );
 
-    togglePassword.querySelector("span").textContent =
-        isHidden ? "🙈" : "👁";
+    togglePassword.classList.toggle(
+        "is-visible",
+        isHidden
+    );
 });
 
 function saveSession(emailValue) {
